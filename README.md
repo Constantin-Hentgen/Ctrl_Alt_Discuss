@@ -1,3 +1,5 @@
+
+
 # Podcast Generator Project
 
 ## Introduction
@@ -29,7 +31,7 @@ Make sure that you’re inside the virtual environement :
 cd Ctrl_Alt_Discuss
 poetry env list
 ```
-Which should return a result such as  :
+Which should return a result such as  :
 `ctrl_alt_discuss-Z2Ju98Sf-py3.11 (Activated)`
 
 Otherwise try the following command :
@@ -49,8 +51,8 @@ poetry install --no-root
 ### Setting Environment Variables
 
 ```bash
-export POETRY_OPENAI_API_KEY="your_openai_api_key_here"
-export POETRY_XI_API_KEY="your_xi_api_key_here"
+export POETRY_OPENAI_API_KEY_LLM="your_openai_api_key_here"
+export POETRY_XI_API_KEYS="your_xi_api_key_here"
 export POETRY_CAD_ROOT_PATH="/path/to/Ctrl_Alt_Discuss"
 ```
 
@@ -63,6 +65,6 @@ poetry run python -i src/main.py
 
 ## Resources
 - OpenAI GPT-3.5-turbo: https://platform.openai.com/
-- OpenAI TTS: https://platform.openai.com/docs/guides/text-to-speech
+- OpenAI TTS:  https://platform.openai.com/docs/guides/text-to-speech
 - Eleven Labs AI TTS: https://www.eleven-labs.ai/text-to-speech
 - Poetry: https://python-poetry.org/docs/
